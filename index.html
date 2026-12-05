@@ -1,20 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>FoodFind | Good Food. Good Mood.</title>
 
-    <!-- CSS Stylesheet -->
+    <!-- Main CSS -->
     <link rel="stylesheet" href="src/css/style.css">
 </head>
+
 <body>
 
-    <!-- Main application content will go here -->
+    <!-- HEADER / NAVIGATION -->
+    <header class="navbar" id="navbar">
+
+        <!-- Navigation will be implemented here -->
+
+    </header>
 
 
-    <!-- JavaScript -->
-    <script src="src/js/script.js"></script>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="home">
+
+        <!-- Hero content will be implemented here -->
+
+    </section>
+
+
+    <!-- MAIN FOOD MENU -->
+    <main class="menu-section" id="menu">
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <div class="search-container">
+
+                <input
+                    type="text"
+                    id="foodSearch"
+                    class="search-input"
+                    placeholder="Search for a meal..."
+                    autocomplete="off"
+                >
+
+                <button type="button" id="clearSearch" class="clear-search">
+                    Clear
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORY FILTERS -->
+        <section class="category-section">
+
+            <h2>Explore Categories</h2>
+
+            <div class="category-list">
+
+                <button class="category-btn active" data-category="all">
+                    All
+                </button>
+
+                <button class="category-btn" data-category="rice">
+                    Rice
+                </button>
+
+                <button class="category-btn" data-category="chicken">
+                    Chicken
+                </button>
+
+                <button class="category-btn" data-category="snacks">
+                    Snacks
+                </button>
+
+                <button class="category-btn" data-category="drinks">
+                    Drinks
+                </button>
+
+                <button class="category-btn" data-category="desserts">
+                    Desserts
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOD DISPLAY -->
+        <section class="food-section">
+
+            <h2>Our Delicious Menu</h2>
+
+            <div class="food-grid" id="foodGrid">
+
+    <!-- Food card template -->
+    <template id="foodCardTemplate">
+
+        <article class="food-card">
+
+            <img
+                src=""
+                alt="Food photograph"
+                class="food-image"
+                loading="lazy"
+            >
+
+            <div class="food-info">
+
+                <h3 class="food-name"></h3>
+
+                <p class="food-description"></p>
+
+                <p class="food-price"></p>
+
+            </div>
+
+        </article>
+
+    </template>
+
+</div>
+
+            <!-- EMPTY RESULTS -->
+            <div class="empty-state" id="emptyState" hidden>
+
+                <h3>No Results Found!</h3>
+
+                <p>We couldn't find any meals matching your search.</p>
+
+                <button type="button" id="emptyClearSearch">
+                    Clear Search
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="footer">
+
+        <!-- Footer content will be implemented here -->
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="src/js/main.js"></script>
+
 </body>
+
 </html>
