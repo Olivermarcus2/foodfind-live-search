@@ -13,38 +13,50 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "Chapman",
             description: "A refreshing fruity drink.",
             category: "drinks",
-            image: "chapman.jpg"
+            image: "chapman.jpg",
+            price: 6500
         },
+
         {
             name: "Chocolate Cake",
             description: "A delicious chocolate dessert.",
             category: "desserts",
-            image: "chocolate-cake.jpg"
+            image: "chocolate-cake.jpg",
+            price: 5500
         },
+
         {
             name: "Fried Chicken",
             description: "Crispy and tasty fried chicken.",
             category: "chicken",
-            image: "fried-chicken.jpg"
+            image: "fried-chicken.jpg",
+            price: 7000
         },
+
         {
             name: "Grilled Chicken",
             description: "Juicy and flavourful grilled chicken.",
             category: "chicken",
-            image: "grilled-chicken.jpg"
+            image: "grilled-chicken.jpg",
+            price: 8500
         },
+
         {
             name: "Jollof Rice",
             description: "A delicious Nigerian rice dish.",
             category: "rice",
-            image: "jollof-rice.jpg"
+            image: "jollof-rice.jpg",
+            price: 4500
         },
+
         {
             name: "Shawarma",
             description: "A tasty wrap filled with delicious ingredients.",
             category: "snacks",
-            image: "shawarma.jpg"
+            image: "shawarma.jpg",
+            price: 5000
         }
+        
     ];
 
     let activeCategory = "all";
@@ -59,7 +71,11 @@ document.addEventListener("DOMContentLoaded", () => {
             foodCard.querySelector(".food-image").alt = food.name;
             foodCard.querySelector(".food-name").textContent = food.name;
             foodCard.querySelector(".food-description").textContent = food.description;
-            foodCard.querySelector(".food-price").textContent = food.price || "";
+            foodCard.querySelector(".food-price").textContent =
+              `₦${Number(food.price).toLocaleString("en-NG", {
+                  minimumFractionDigits: 2,
+                  maximumFractionDigits: 2
+              })}`;
 
             foodGrid.appendChild(foodCard);
         });

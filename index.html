@@ -8,6 +8,11 @@
     <title>FoodFind | Good Food. Good Mood.</title>
 
     <!-- Main CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="src/css/style.css">
 </head>
 
@@ -16,15 +21,47 @@
     <!-- HEADER / NAVIGATION -->
     <header class="navbar" id="navbar">
 
-        <a href="#home" class="logo">FoodFind.</a>
+         <a href="#home" class="logo">
+            <svg class="logo-icon" viewBox="0 0 48 48" aria-hidden="true">
+                <path fill="#FF6900" d="M14 36v-6a9 9 0 0 1-2-17 8 8 0 0 1 12-4 8 8 0 0 1 12 4 9 9 0 0 1-2 17v6a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z"/>
+                <g stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none">
+                    <path d="M19 17v6a2 2 0 0 0 2 2m0-8v6a2 2 0 0 1-2 2m-2 0v8"/>
+                    <path d="M30 25v9"/>
+                </g>
+                <ellipse cx="30" cy="20" rx="2.6" ry="4.2" fill="#fff"/>
+            </svg>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#menu">Explore Menu</a></li>
-            <li><a href="#footer">Contact</a></li>
-        </ul>
+            <span class="logo-text">Food<span>Find</span></span>
+        </a>
 
-        <a href="#menu" class="nav-cta">Explore Food</a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#footer">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="#menu" class="cart-btn" aria-label="Cart, 0 items">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.5L22 7H6"/>
+                    <circle cx="10" cy="21" r="1.2"/>
+                    <circle cx="18" cy="21" r="1.2"/>
+                </svg>
+                <span class="cart-count">0</span>
+            </a>
+
+            <a href="#menu" class="order-btn">
+                Order Now
+                <span>→</span>
+            </a>
+
+        </div>
 
     </header>
 
@@ -34,19 +71,34 @@
 
         <div class="hero-content">
 
-            <p class="hero-label">WELCOME TO FOODFIND</p>
-
             <h1>
-                Discover Delicious Food
-                <span>Near You.</span>
+                Find Your
+                <span>Favourite Meal</span>
             </h1>
 
-            <p class="hero-description">
-                Good food brings people together. Explore our delicious menu
-                and find your next favourite meal.
-            </p>
+            <p>Search, explore and enjoy delicious meals!</p>
 
-            <a href="#menu" class="hero-btn">Explore Our Menu</a>
+        </div>
+
+        <div class="hero-tagline" aria-hidden="true">
+            <span>Good Food,<br>Good Mood!</span>
+
+            <svg viewBox="0 0 120 14">
+                <path d="M4 10c30-9 70-9 112-4"
+                    fill="none"
+                    stroke="#FF9A2E"
+                    stroke-width="3"
+                    stroke-linecap="round"/>
+            </svg>
+        </div>
+
+        <div class="hero-visual">
+
+            <img
+                class="hero-image"
+                src="assets/images/hero-food.webp"
+                alt="Plate of Jollof rice with grilled chicken"
+            >
 
         </div>
 
@@ -57,106 +109,149 @@
     <main class="menu-section" id="menu">
 
         <!-- SEARCH SECTION -->
-        <section class="search-section">
+    <section class="search-section">
 
-            <div class="search-container">
+        <div class="search-container">
 
-                <input
-                    type="text"
-                    id="foodSearch"
-                    class="search-input"
-                    placeholder="Search for a meal..."
-                    autocomplete="off"
-                >
+        <!-- SEARCH ICON -->
+            <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m16 16 4 4"></path>
+                </svg>
+            </span>
 
-                <button type="button" id="clearSearch" class="clear-search">
-                    Clear
-                </button>
+        <!-- SEARCH INPUT -->
+            <input
+                type="text"
+                id="foodSearch"
+                class="search-input"
+                placeholder="Search for a meal..."
+                autocomplete="off"
+            >
 
-            </div>
+        <!-- CLEAR BUTTON -->
+            <button
+                type="button"
+                id="clearSearch"
+                class="clear-search"
+                aria-label="Clear search"
+            >
+                &times;
+            </button>
 
-        </section>
+        <!-- SEARCH BUTTON -->
+            <button
+                type="button"
+                class="search-submit"
+                aria-label="Search menu"
+        >
+                <svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m16 16 4 4"></path>
+                </svg>
+            </button>
+
+        </div>
+
+    </section>
+
+        <!-- CATEGORY SECTION -->
+    <section class="category-section">
+
+        <div class="category-list">
+
+            <button class="category-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="category-btn" data-category="rice">
+                <span class="category-icon">🍚</span>
+                Rice
+            </button>
+
+            <button class="category-btn" data-category="chicken">
+                <span class="category-icon">🍗</span>
+                Chicken
+            </button>
+
+            <button class="category-btn" data-category="snacks">
+                <span class="category-icon">🌮</span>
+                Snacks
+            </button>
+
+            <button class="category-btn" data-category="drinks">
+                <span class="category-icon">🥤</span>
+                Drinks
+            </button>
+
+            <button class="category-btn" data-category="desserts">
+                <span class="category-icon">🧁</span>
+                Desserts
+            </button>
+
+        </div>
+
+    </section>
 
 
-        <!-- CATEGORY FILTERS -->
-        <section class="category-section">
-
-            <h2>Explore Categories</h2>
-
-            <div class="category-list">
-
-                <button class="category-btn active" data-category="all">
-                    All
-                </button>
-
-                <button class="category-btn" data-category="rice">
-                    Rice
-                </button>
-
-                <button class="category-btn" data-category="chicken">
-                    Chicken
-                </button>
-
-                <button class="category-btn" data-category="snacks">
-                    Snacks
-                </button>
-
-                <button class="category-btn" data-category="drinks">
-                    Drinks
-                </button>
-
-                <button class="category-btn" data-category="desserts">
-                    Desserts
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- FOOD DISPLAY -->
+       <!-- FOOD DISPLAY -->
         <section class="food-section">
 
             <h2>Our Delicious Menu</h2>
 
+    <!-- FOOD GRID -->
             <div class="food-grid" id="foodGrid">
-
-    <!-- Food card template -->
-    <template id="foodCardTemplate">
-
-        <article class="food-card">
-
-            <img
-                src=""
-                alt="Food photograph"
-                class="food-image"
-                loading="lazy"
-            >
-
-            <div class="food-info">
-
-                <h3 class="food-name"></h3>
-
-                <p class="food-description"></p>
-
-                <p class="food-price"></p>
-
             </div>
 
-        </article>
+    <!-- FOOD CARD TEMPLATE -->
+            <template id="foodCardTemplate">
 
-    </template>
+                <article class="food-card">
 
-</div>
+                    <img
+                        src=""
+                        alt="Food photograph"
+                        class="food-image"
+                        loading="lazy"
+                    >
 
-            <!-- EMPTY RESULTS -->
+                    <div class="food-info">
+
+                        <h3 class="food-name"></h3>
+
+                        <p class="food-description"></p>
+
+                        <div class="food-card-bottom">
+
+                            <p class="food-price"></p>
+
+                            <button type="button" class="add-to-cart-btn">
+                                🛒 Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </template>
+
+    <!-- EMPTY STATE -->
             <div class="empty-state" id="emptyState" hidden>
 
-                <h3>No Results Found!</h3>
+               <h3>No results found!</h3>
 
-                <p>We couldn't find any meals matching your search.</p>
+               <p>Try searching for something else, like "chicken" or "rice".</p>
 
-                <button type="button" id="emptyClearSearch">
+               <button type="button" id="emptyClearSearch">
                     Clear Search
                 </button>
 
@@ -166,13 +261,98 @@
 
     </main>
 
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
 
-    <!-- FOOTER -->
-    <footer class="footer" id="footer">
+        <div class="about-content">
 
-        <!-- Footer content will be implemented here -->
+            <p class="about-label">ABOUT FOODFIND</p>
 
-    </footer>
+            <h2>Good Food. Good Mood.</h2>
+
+            <p>
+                FoodFind makes discovering delicious meals easier.
+                Explore different food categories, search for your
+                favourite meals and find something delicious to enjoy.
+            </p>
+
+            <a href="#menu" class="about-btn">
+                Explore Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER SECTION -->
+<footer class="footer" id="footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND LOGO -->
+        <a href="#home" class="footer-brand">
+
+            <div class="footer-brand-top">
+
+                <svg class="footer-logo-icon" viewBox="0 0 48 48" aria-hidden="true">
+                    <path fill="#FF6900" d="M14 36v-6a9 9 0 0 1-2-17 8 8 0 0 1 12-4 8 8 0 0 1 12 4 9 9 0 0 1-2 17v6a2 2 0 0 1-2 2H16a2 2 0 0 1-2-2z"/>
+                    <g stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none">
+                        <path d="M19 17v6a2 2 0 0 0 2 2m0-8v6a2 2 0 0 1-2 2m-2 0v8"/>
+                        <path d="M30 25v9"/>
+                    </g>
+                    <ellipse cx="30" cy="20" rx="2.6" ry="4.2" fill="#fff"/>
+                </svg>
+
+                <span class="footer-logo-text">
+                    Food<span>Find</span>
+                </span>
+
+            </div>
+
+            <p>Good Food. Good Mood.</p>
+
+        </a>
+
+        <!-- FOOTER NAVIGATION -->
+        <nav class="footer-nav" aria-label="Footer navigation">
+
+            <a href="#home">Home</a>
+            <span>|</span>
+
+            <a href="#menu">Menu</a>
+            <span>|</span>
+
+            <a href="#about">About</a>
+            <span>|</span>
+
+            <a href="#footer">Contact</a>
+
+        </nav>
+
+        <!-- SOCIAL MEDIA LINKS -->
+        <div class="footer-socials">
+
+            <a href="#" aria-label="Facebook">
+                <span>f</span>
+            </a>
+
+            <a href="#" aria-label="X">
+                <span>𝕏</span>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+                <span>◎</span>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+                <span>▶</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
 
 
     <!-- JAVASCRIPT -->
