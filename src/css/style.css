@@ -1021,7 +1021,7 @@ body {
     gap: 6px;
     padding: 10px 14px;
     border: none;
-    border-radius: 8px;
+    border-radius: 20px;
     background-color: var(--primary-orange);
     color: var(--white);
     font-size: 13px;
