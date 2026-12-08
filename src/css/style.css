@@ -367,3 +367,156 @@ body {
 .footer a:hover {
     color: var(--primary-orange);
 }
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .navbar .nav-links {
+        gap: 18px;
+    }
+
+    .hero-section {
+        padding: 60px 5%;
+    }
+
+    .hero-section h1 {
+        font-size: 42px;
+    }
+
+    .menu-section {
+        padding: 50px 5%;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .navbar .logo {
+        font-size: 25px;
+    }
+
+    .navbar .nav-links {
+        gap: 15px;
+    }
+
+    .navbar .nav-links a {
+        font-size: 14px;
+    }
+
+    .navbar .nav-cta {
+        padding: 10px 18px;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding: 60px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .menu-section {
+        padding: 40px 20px;
+    }
+
+    .menu-section h2 {
+        font-size: 25px;
+    }
+
+    .search-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .clear-search {
+        width: 100%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-image {
+        height: 200px;
+    }
+
+}
+
+
+/* SMALL MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .navbar .nav-links {
+        gap: 10px;
+    }
+
+    .navbar .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-label {
+        font-size: 10px !important;
+    }
+
+    .hero-btn {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+    .category-btn {
+        padding: 9px 16px;
+        font-size: 13px;
+    }
+
+    .food-info {
+        padding: 15px;
+    }
+
+}
+
+/* DESKTOP SCREENS */
+
+@media (min-width: 1200px) {
+
+    .food-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+
+    .hero-section h1 {
+        font-size: 56px;
+    }
+
+}
