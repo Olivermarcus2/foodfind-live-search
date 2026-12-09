@@ -1,0 +1,17 @@
+.filters {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+button {
+padding: 8px 16px;
+border: 1px solid #ccc;
+background: white;
+cursor: pointer;
+border-radius: 20px;
+}
+button.active {
+background: #e65100;
+color: white;
+border-color: #e65100;
+}
